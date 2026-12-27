@@ -653,13 +653,17 @@
       return '';
     }
 
+    var gasId = getQueryParam('g');
+    var resolvedCalUrl = getQueryParam('cal') ||
+      (gasId ? ('https://script.google.com/macros/s/' + gasId + '/exec') : '');
+
     var CONFIG = {
       locationName: 'NAGOYA',
       latitude: 35.0836,    // 名古屋市緑区付近
       longitude: 136.9698,
-      // URLに ?cal=https://script.google.com/... を付けて渡すと実データに切り替わります
+      // URLに ?cal=... または ?g=<GASのID> を付けて渡すと実データに切り替わります
       // （GitHubをPublic公開してもコードにURLが残らないため安全です）
-      calendarGasUrl: getQueryParam('cal') || '',
+      calendarGasUrl: resolvedCalUrl,
       autoReturnSeconds: 30, // スライド後、操作なしで時計画面に戻る秒数（0で無効）
       weatherRefreshMinutes: 15,
       calendarRefreshMinutes: 15
