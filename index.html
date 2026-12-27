@@ -129,11 +129,12 @@
     .date-text .weekday.sat { color: #61afef; }
 
     .location-badge {
-      font-size: 16px;
+      font-size: 15px;
       color: #6e6e7a;
-      letter-spacing: 0.1em;
+      letter-spacing: 0.14em;
       display: flex;
       align-items: center;
+      margin-bottom: 10px;
     }
 
     .status-dot {
@@ -247,7 +248,8 @@
       justify-content: space-between;
       align-items: center;
       border-top: 1px solid #141418;
-      padding-top: 16px;
+      padding-top: 14px;
+      margin-bottom: 44px;
       font-size: 16px;
       color: #6b6b76;
     }
@@ -293,7 +295,7 @@
        ==================== */
     .slide-header {
       display: flex;
-      justify-content: space-between;
+      justify-content: flex-start;
       align-items: baseline;
       border-bottom: 1px solid #1a1a1f;
       padding-bottom: 16px;
@@ -306,6 +308,7 @@
       letter-spacing: 0.14em;
       text-transform: uppercase;
       color: #ffffff;
+      margin-right: 20px;
     }
 
     .slide-sub {
@@ -565,10 +568,6 @@
       <section class="slide">
         <div class="s1-top">
           <div class="date-text" id="dateText">---- / -- / --</div>
-          <div class="location-badge">
-            <span class="status-dot" id="statusDot"></span>
-            <span id="locationName">NAGOYA</span>
-          </div>
         </div>
 
         <div class="s1-main">
@@ -578,6 +577,10 @@
           </div>
 
           <div class="weather-block">
+            <div class="location-badge">
+              <span class="status-dot" id="statusDot"></span>
+              <span id="locationName">NAGOYA</span>
+            </div>
             <div class="weather-now-row">
               <svg class="weather-icon-lg" id="weatherIconLg" viewBox="0 0 24 24"></svg>
               <div class="temp-now"><span id="tempNow">--</span><span class="temp-unit">°C</span></div>
